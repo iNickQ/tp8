@@ -1,0 +1,343 @@
+body {
+    margin: 0;
+    /* Se elimina el margen por defecto del navegador para control total */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    /* Fuente moderna y legible en todas las pantallas */
+    background: #f7f3ee;
+    /* Color de fondo cálido y suave */
+    color: #3a2c1a;
+    /* Color de texto oscuro para buen contraste */
+    line-height: 1.6;
+    /* Espaciado entre líneas para mejor legibilidad */
+}
+
+/* ===== SECCIÓN HERO - Banner principal con título ===== */
+.hero {
+    background: linear-gradient(rgba(255, 200, 120, 0.7), rgba(255, 200, 120, 0.7)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    /* Gradiente superpuesto + imagen de fondo responsive */
+    padding: 3rem 1rem 2rem 1rem;
+    /* Padding mayor en vertical para espaciado, flexible en horizontal */
+    text-align: center;
+    /* Centra el contenido del título */
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    /* Tamaño grande para escritorio, se ajustará en media queries */
+    margin: 0;
+    /* Sin margen para control preciso del espaciado */
+    color: #fff;
+    /* Texto blanco para contraste con fondo oscuro */
+    text-shadow: 1px 2px 8px #b97b3e;
+    /* Sombra para legibilidad sobre imagen de fondo */
+}
+
+.subtitulo {
+    font-size: 1.3rem;
+    /* Tamaño menor que el título, proporcional */
+    color: #fffbe7;
+    /* Amarillo claro para destacar */
+    margin-top: 0.5rem;
+    /* Espacio reducido desde el título */
+    text-shadow: 1px 1px 6px #b97b3e;
+    /* Sombra para mejor legibilidad */
+}
+
+/* ===== CONTENEDOR PRINCIPAL - Ancho máximo para mantener legibilidad ===== */
+.contenedor {
+    max-width: 900px;
+    /* Ancho máximo en escritorio para no estirar demasiado */
+    width: 95%;
+    /* Se usa 95% para dejar margen en pantallas pequeñas */
+    margin: 2rem auto;
+    /* Centrado automático con margen superior/inferior */
+    background: #fff;
+    /* Fondo blanco para contraste */
+    border-radius: 18px;
+    /* Bordes redondeados para diseño moderno */
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    /* Sombra sutil para profundidad */
+    padding: 2rem;
+    /* Espaciado interno generoso */
+}
+
+/* ===== SECCIÓN INTRO - Imagen + texto con flexbox ===== */
+.intro {
+    display: flex;
+    /* Flexbox para alineación flexible */
+    align-items: center;
+    /* Centra verticalmente los elementos */
+    gap: 2rem;
+    /* Espacio entre imagen y texto */
+    margin-bottom: 2rem;
+    /* Espacio inferior antes de ingredientes-pasos */
+    flex-wrap: wrap;
+    /* Permite que se apilen si no hay espacio suficiente */
+}
+
+.img-circular {
+    width: 160px;
+    height: 160px;
+    /* Tamaño fijo en escritorio, se ajustará en media queries */
+    max-width: 100%;
+    /* Nunca supera el contenedor padre */
+    object-fit: cover;
+    /* Mantiene proporciones de imagen */
+    border-radius: 50%;
+    /* Hace la imagen circular */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    /* Sombra sutil */
+    border: 4px solid #ffe0b2;
+    /* Borde dorado para resaltar */
+    flex-shrink: 0;
+    /* Evita que se encoja en pantallas pequeñas */
+}
+
+/* ===== SECCIÓN INGREDIENTES Y PASOS - Layout en dos columnas ===== */
+.ingredientes-pasos {
+    display: flex;
+    /* Flexbox para crear columnas */
+    gap: 2rem;
+    /* Espacio entre columnas */
+    flex-wrap: wrap;
+    /* Se apilan en pantallas pequeñas */
+}
+
+.ingredientes, .pasos {
+    flex: 1 1 300px;
+    /* Crece flexible, base 300px, se apila si < 300px */
+    background: #fff8e1;
+    /* Fondo amarillo claro para diferenciación */
+    border-radius: 12px;
+    /* Bordes redondeados */
+    padding: 1.5rem;
+    /* Espaciado interno */
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    /* Sombra muy sutil */
+}
+
+.ingredientes h2, .pasos h2 {
+    margin-top: 0;
+    /* Sin margen superior para aprovechar padding del contenedor */
+    margin-bottom: 1rem;
+    /* Espacio entre título y contenido */
+    color: #b97b3e;
+    /* Color marrón cálido */
+    font-size: 1.5rem;
+    /* Tamaño destacado pero no excesivo */
+}
+
+ul, ol {
+    margin-left: 1.2rem;
+    /* Indentación para listas */
+    padding-left: 0;
+    /* Elimina padding por defecto */
+    margin-top: 0.5rem;
+    /* Espacio superior reducido */
+}
+
+li {
+    margin-bottom: 0.7rem;
+    /* Espacio entre elementos de lista para mejor legibilidad */
+}
+
+footer {
+    text-align: center;
+    /* Texto centrado */
+    padding: 1.2rem;
+    /* Espaciado interno */
+    background: #b97b3e;
+    /* Color marrón cálido */
+    color: #fff;
+    /* Texto blanco */
+    margin-top: 2rem;
+    /* Espacio superior */
+    border-radius: 0 0 12px 12px;
+    /* Bordes redondeados solo en la base */
+    font-size: 1rem;
+    /* Tamaño normal */
+}
+
+/* ===== MEDIA QUERY PARA TABLETS (768px - 1024px) ===== */
+@media (max-width: 1024px) {
+    /* Ajustes para tablets en horizontal */
+    .contenedor {
+        max-width: 95%;
+        /* Ancho más flexible */
+        padding: 1.5rem;
+        /* Padding reducido para aprovechar espacio */
+    }
+    
+    .hero-content h1 {
+        font-size: 2.3rem;
+        /* Título más pequeño en tablets */
+    }
+    
+    .subtitulo {
+        font-size: 1.1rem;
+        /* Subtítulo más pequeño */
+    }
+    
+    .ingredientes-pasos {
+        gap: 1.5rem;
+        /* Espaciado reducido entre columnas */
+    }
+}
+
+/* ===== MEDIA QUERY PARA MÓVILES GRANDES (481px - 768px) ===== */
+@media (max-width: 768px) {
+    /* Ajustes para tablets en vertical y móviles grandes */
+    .contenedor {
+        width: 100%;
+        /* Ancho total */
+        margin: 1rem auto;
+        /* Margen reducido */
+        padding: 1.2rem;
+        /* Padding menor para móviles */
+        border-radius: 12px;
+        /* Bordes más pequeños */
+    }
+    
+    .hero {
+        padding: 2rem 1rem 1.5rem 1rem;
+        /* Padding reducido */
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+        /* Título más pequeño */
+    }
+    
+    .subtitulo {
+        font-size: 1rem;
+        /* Subtítulo más pequeño */
+    }
+    
+    .intro {
+        flex-direction: column;
+        /* Imagen arriba, texto abajo */
+        gap: 1.2rem;
+        /* Espacio reducido */
+        text-align: center;
+        /* Texto centrado en móviles */
+    }
+    
+    .img-circular {
+        width: 140px;
+        height: 140px;
+        /* Imagen más pequeña en móviles */
+    }
+    
+    .ingredientes-pasos {
+        flex-direction: column;
+        /* Una columna en móviles */
+        gap: 1rem;
+        /* Espaciado reducido */
+    }
+    
+    .ingredientes, .pasos {
+        flex: 1 1 auto;
+        /* Se adapta al contenedor */
+        padding: 1rem;
+        /* Padding reducido */
+    }
+    
+    .ingredientes h2, .pasos h2 {
+        font-size: 1.3rem;
+        /* Títulos más pequeños */
+    }
+    
+    ul, ol {
+        margin-left: 1rem;
+        /* Indentación reducida */
+        font-size: 0.95rem;
+        /* Texto más pequeño pero legible */
+    }
+    
+    footer {
+        padding: 1rem;
+        /* Padding reducido */
+        font-size: 0.9rem;
+        /* Texto más pequeño */
+        margin-top: 1.5rem;
+        /* Margen reducido */
+    }
+}
+
+/* ===== MEDIA QUERY PARA MÓVILES PEQUEÑOS (hasta 480px) ===== */
+@media (max-width: 480px) {
+    /* Ajustes para celulares pequeños */
+    .contenedor {
+        width: 100%;
+        margin: 0.5rem auto;
+        padding: 1rem;
+        border-radius: 8px;
+    }
+    
+    .hero {
+        padding: 1.5rem 0.8rem 1rem 0.8rem;
+        /* Padding mínimo */
+    }
+    
+    .hero-content h1 {
+        font-size: 1.7rem;
+        /* Título muy pequeño */
+        word-wrap: break-word;
+        /* Rompe palabras largas */
+    }
+    
+    .subtitulo {
+        font-size: 0.9rem;
+        /* Subtítulo muy pequeño */
+    }
+    
+    .intro {
+        gap: 1rem;
+        /* Espacio mínimo */
+    }
+    
+    .img-circular {
+        width: 120px;
+        height: 120px;
+        /* Imagen pequeña */
+        border: 3px solid #ffe0b2;
+    }
+    
+    .ingredientes, .pasos {
+        padding: 0.8rem;
+        /* Padding mínimo */
+    }
+    
+    .ingredientes h2, .pasos h2 {
+        font-size: 1.2rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    ul, ol {
+        margin-left: 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    li {
+        margin-bottom: 0.5rem;
+    }
+    
+    footer {
+        padding: 0.8rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* ===== COMENTARIOS FINALES SOBRE RESPONSIVIDAD ===== */
+/* Se usan media queries en tres puntos de quiebre: 1024px, 768px y 480px */
+/* Esto cubre escritorio, tablets y móviles respectivamente */
+/* Se utiliza flex-wrap y flex-direction para adaptabilidad */
+/* Las unidades rem escalan con el tamaño de fuente base */
+/* El max-width en contenedor limita el ancho para mantener legibilidad */
+/* Las imágenes usan max-width: 100% para no superar su contenedor */
+/* Los paddings y márgenes disminuyen en pantallas pequeñas */
+/* Los tamaños de fuente se reducen proporcionalmente para móviles */
+/* El diseño prioriza la legibilidad sobre la estética en dispositivos pequeños */
+/* Los colores y sombras se mantienen consistentes para identidad visual */
+/* Se evitan elementos fijos o muy anchos que causen scroll horizontal */
+/* La disposición es mobile-first, m
